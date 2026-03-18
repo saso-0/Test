@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #0c0c0c;
+    color: #f2f2f2;
+    font-family: 'Metal Mania', cursive;
+    line-height: 1.7;
+}
+
+header {
+    background: #120f0f;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 3px solid #e60000;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #e60000;
+    margin: 0;
+    letter-spacing: 1.5px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #ccc;
+    margin-top: 8px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: #1b1b1b;
+    padding: 20px;
+    margin-bottom: 50px;
+    border-left: 6px solid #e60000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    border-radius: 6px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #e60000;
+    margin-bottom: 12px;
+    text-shadow: 1px 1px #000;
+}
+
+p {
+    font-size: 1.15rem;
+    text-align: justify;
+}
+
+blockquote {
+    border-left: 4px solid #e60000;
+    padding-left: 18px;
+    font-style: italic;
+    color: #ff7373;
+    margin: 16px 0;
+}
+
+section.hits ul {
+    list-style: none;
+    padding: 0;
+}
+
+section.hits li {
+    margin: 12px 0;
+}
+
+section.hits a {
+    color: #ff0000;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+section.hits a:hover {
+    text-decoration: underline;
+    color: #ff4d4d;
+}
+
+footer {
+    background: #120f0f;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 3px solid #e60000;
+    color: #999;
+    font-size: 0.9rem;
+}
